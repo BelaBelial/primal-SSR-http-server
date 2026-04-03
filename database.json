@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Alice In Wonderland",
+        "author": "Lewis Carroll",
+        "lang": "Portuguese"
+    },
+    {
+        "id": 2,
+        "name": "Crime and Punishment",
+        "author": "Fyodor Dostoievsky",
+        "lang": "Portuguese"
+    },
+    {
+        "id": 3,
+        "name": "Dracula",
+        "author": "Bram Stoker",
+        "lang": "Portuguese"
+    },
+    {
+        "id": 1,
+        "name": "The Catcher In The Rye",
+        "author": "J. D. Salinger",
+        "lang": "English"
+    },
+    {
+        "id": "4",
+        "name": "Gente Pobre",
+        "author": "Dostoyevski",
+        "lang": "Portuguese"
+    },
+    {
+        "id": "5",
+        "name": "The Belljar",
+        "author": "Silvia Plath",
+        "lang": "English"
+    }
+]
